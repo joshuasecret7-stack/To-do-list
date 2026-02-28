@@ -1,0 +1,20 @@
+{
+    "name": "To-Do List App",
+    "short_name": "To-Do List",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "rgb(1, 30, 248)",
+    "theme_color": "rgb(237, 151, 249)",
+    "icon": [
+        {
+            "src": "logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
